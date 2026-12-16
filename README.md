@@ -1,5 +1,7 @@
 # Velocity Desktop
 
+![Velocity Desktop](promo.jpg)
+
 Velocity Desktop is the computer app for Velocity. It finds PlayStations on the local network, keeps a local console list, and gives you a place for the save library and backups.
 
 This repository holds public install files only. Desktop source is open under MIT at [InertiaUX/velocity-desktop](https://github.com/InertiaUX/velocity-desktop).
