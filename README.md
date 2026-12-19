@@ -16,30 +16,30 @@ Velocity is not affiliated with PlayStation or SIE.
 
 ## Download
 
-Version **0.1.7**.
+Version **0.2.0**.
 
 ### macOS Apple Silicon
 
-- [Velocity-Desktop-0.1.7-macOS-arm64.dmg](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.1.7/Velocity-Desktop-0.1.7-macOS-arm64.dmg)
-- [Velocity-Desktop-0.1.7-macOS-arm64.zip](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.1.7/Velocity-Desktop-0.1.7-macOS-arm64.zip)
+- [Velocity-Desktop-0.2.0-macOS-arm64.dmg](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.2.0/Velocity-Desktop-0.2.0-macOS-arm64.dmg)
+- [Velocity-Desktop-0.2.0-macOS-arm64.zip](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.2.0/Velocity-Desktop-0.2.0-macOS-arm64.zip)
 
 ### macOS Intel
 
-- [Velocity-Desktop-0.1.7-macOS-x86_64.dmg](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.1.7/Velocity-Desktop-0.1.7-macOS-x86_64.dmg)
-- [Velocity-Desktop-0.1.7-macOS-x86_64.zip](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.1.7/Velocity-Desktop-0.1.7-macOS-x86_64.zip)
+- [Velocity-Desktop-0.2.0-macOS-x86_64.dmg](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.2.0/Velocity-Desktop-0.2.0-macOS-x86_64.dmg)
+- [Velocity-Desktop-0.2.0-macOS-x86_64.zip](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.2.0/Velocity-Desktop-0.2.0-macOS-x86_64.zip)
 
 ### Windows
 
-- [Velocity-Desktop-0.1.7-windows-x64-setup.exe](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.1.7/Velocity-Desktop-0.1.7-windows-x64-setup.exe)
+- [Velocity-Desktop-0.2.0-windows-x64-setup.exe](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.2.0/Velocity-Desktop-0.2.0-windows-x64-setup.exe)
 
 ### Linux
 
-- [Velocity-Desktop-0.1.7-linux-x64.AppImage](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.1.7/Velocity-Desktop-0.1.7-linux-x64.AppImage)
-- [Velocity-Desktop-0.1.7-linux-x64.deb](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.1.7/Velocity-Desktop-0.1.7-linux-x64.deb)
+- [Velocity-Desktop-0.2.0-linux-x64.AppImage](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.2.0/Velocity-Desktop-0.2.0-linux-x64.AppImage)
+- [Velocity-Desktop-0.2.0-linux-x64.deb](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.2.0/Velocity-Desktop-0.2.0-linux-x64.deb)
 
 ### Checksums
 
-- [SHA256SUMS](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.1.7/SHA256SUMS)
+- [SHA256SUMS](https://github.com/InertiaUX/velocity-desktop-releases/releases/download/v0.2.0/SHA256SUMS)
 
 ```sh
 shasum -a 256 -c SHA256SUMS
@@ -59,7 +59,7 @@ The `.zip` is the same app if you would rather skip the disk image.
 
 ## Install on Windows
 
-1. Download `Velocity-Desktop-0.1.7-windows-x64-setup.exe`.
+1. Download `Velocity-Desktop-0.2.0-windows-x64-setup.exe`.
 2. Run it. Windows may ask for WebView2 if that runtime is missing.
 3. Open Velocity Desktop from the Start menu.
 
@@ -67,11 +67,11 @@ The `.zip` is the same app if you would rather skip the disk image.
 
 AppImage:
 
-1. Download `Velocity-Desktop-0.1.7-linux-x64.AppImage`.
-2. Make it executable: `chmod +x Velocity-Desktop-0.1.7-linux-x64.AppImage`
+1. Download `Velocity-Desktop-0.2.0-linux-x64.AppImage`.
+2. Make it executable: `chmod +x Velocity-Desktop-0.2.0-linux-x64.AppImage`
 3. Run it. The computer needs WebKitGTK.
 
-Debian and Ubuntu can use `Velocity-Desktop-0.1.7-linux-x64.deb` instead.
+Debian and Ubuntu can use `Velocity-Desktop-0.2.0-linux-x64.deb` instead.
 
 Pairing on Linux also needs permission to open UDP 1006 and TCP 1004. Desktop asks for that permission when Pair starts if the signed-in user cannot bind those ports.
 
